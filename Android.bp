@@ -401,7 +401,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libutils",
                 "android.hardware.audio.common-util",
-                "android.hidl.memory@1.0-hot60",
+                "android.hidl.memory@1.0",
                 "android.hardware.audio.common@6.0",
                 "android.hardware.audio.common@6.0-util",
                 "android.hardware.audio.effect@6.0",
@@ -465,7 +465,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libutils",
                 "android.hardware.audio.common-util",
-                "android.hidl.memory@1.0-hot60",
+                "android.hidl.memory@1.0",
                 "android.hardware.audio.common@7.0",
                 "android.hardware.audio.common@7.0-util",
                 "android.hardware.audio.effect@7.0",
@@ -923,7 +923,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.soundtrigger@2.2",
                 "android.hardware.soundtrigger@2.3",
                 "android.hidl.allocator@1.0",
-                "android.hidl.memory@1.0-hot60",
+                "android.hidl.memory@1.0",
                 "libc++",
                 "libc",
                 "libm",
@@ -1134,8 +1134,8 @@ cc_prebuilt_library_shared {
                 "libbwc",
                 "libhidltransport",
                 "libhwbinder",
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
-                "vendor.mediatek.hardware.bluetooth.audio@2.2",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
+                "vendor.mediatek.hardware.bluetooth.audio@2.2-stock",
                 "libtinycompress",
                 "libaedv",
                 "libdrm",
@@ -1172,8 +1172,8 @@ cc_prebuilt_library_shared {
                 "libbwc",
                 "libhidltransport",
                 "libhwbinder",
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
-                "vendor.mediatek.hardware.bluetooth.audio@2.2",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
+                "vendor.mediatek.hardware.bluetooth.audio@2.2-stock",
                 "libtinycompress",
                 "libaedv",
                 "libdrm",
@@ -1521,7 +1521,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libgralloctypes-hot60",
                 "libdrm",
-                "android.hardware.graphics.allocator@4.0-hot60",
+                "android.hardware.graphics.allocator@4.0",
                 "android.hardware.graphics.mapper@4.0-hot60",
                 "libc++",
                 "libc",
@@ -1864,7 +1864,7 @@ cc_prebuilt_library_shared {
                 "vendor.mediatek.hardware.pq@2.14",
                 "vendor.mediatek.hardware.pq@2.15",
                 "android.hidl.allocator@1.0",
-                "android.hidl.memory@1.0-hot60",
+                "android.hidl.memory@1.0",
                 "libdrm",
                 "libaalservice",
                 "libpqframework",
@@ -2120,7 +2120,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/hw/vendor.mediatek.hardware.bluetooth.audio@2.1-impl.so",
             ],
             shared_libs: [
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
                 "libbase",
                 "libbluetooth_audio_session_mediatek",
                 "libcutils",
@@ -2144,7 +2144,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.1-impl.so",
             ],
             shared_libs: [
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
                 "libbase",
                 "libbluetooth_audio_session_mediatek",
                 "libcutils",
@@ -2182,8 +2182,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so",
             ],
             shared_libs: [
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
-                "vendor.mediatek.hardware.bluetooth.audio@2.2",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
+                "vendor.mediatek.hardware.bluetooth.audio@2.2-stock",
                 "libbase",
                 "libbluetooth_audio_session_mediatek",
                 "libcutils",
@@ -2207,8 +2207,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so",
             ],
             shared_libs: [
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
-                "vendor.mediatek.hardware.bluetooth.audio@2.2",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
+                "vendor.mediatek.hardware.bluetooth.audio@2.2-stock",
                 "libbase",
                 "libbluetooth_audio_session_mediatek",
                 "libcutils",
@@ -8629,8 +8629,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libbluetooth_audio_session_mediatek.so",
             ],
             shared_libs: [
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
-                "vendor.mediatek.hardware.bluetooth.audio@2.2",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
+                "vendor.mediatek.hardware.bluetooth.audio@2.2-stock",
                 "libbase",
                 "libcutils",
                 "libfmq",
@@ -8648,8 +8648,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libbluetooth_audio_session_mediatek.so",
             ],
             shared_libs: [
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
-                "vendor.mediatek.hardware.bluetooth.audio@2.2",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
+                "vendor.mediatek.hardware.bluetooth.audio@2.2-stock",
                 "libbase",
                 "libcutils",
                 "libfmq",
@@ -11199,9 +11199,9 @@ cc_prebuilt_library_shared {
                 "libtinyxml2-v31",
                 "libhidlbase",
                 "libhardware",
-                "vendor.mediatek.hardware.netdagent@1.0",
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
-                "vendor.mediatek.hardware.bluetooth.audio@2.2",
+                "vendor.mediatek.hardware.netdagent@1.0-stock",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
+                "vendor.mediatek.hardware.bluetooth.audio@2.2-stock",
                 "libbluetooth_audio_session_mediatek",
                 "vendor.mediatek.hardware.mtkpower@1.0",
                 "vendor.mediatek.hardware.mtkpower@1.1",
@@ -11230,9 +11230,9 @@ cc_prebuilt_library_shared {
                 "libtinyxml2-v31",
                 "libhidlbase",
                 "libhardware",
-                "vendor.mediatek.hardware.netdagent@1.0",
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
-                "vendor.mediatek.hardware.bluetooth.audio@2.2",
+                "vendor.mediatek.hardware.netdagent@1.0-stock",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
+                "vendor.mediatek.hardware.bluetooth.audio@2.2-stock",
                 "libbluetooth_audio_session_mediatek",
                 "vendor.mediatek.hardware.mtkpower@1.0",
                 "vendor.mediatek.hardware.mtkpower@1.1",
@@ -20019,7 +20019,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.bluetooth.audio@2.1",
+    name: "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
     owner: "itel",
     strip: {
         none: true,
@@ -20027,7 +20027,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/vendor.mediatek.hardware.bluetooth.audio@2.1.so",
+                "proprietary/vendor/lib/vendor.mediatek.hardware.bluetooth.audio@2.1-stock.so",
             ],
             shared_libs: [
                 "android.hardware.audio.common@5.0",
@@ -20044,7 +20044,7 @@ cc_prebuilt_library_shared {
         },
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1.so",
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1-stock.so",
             ],
             shared_libs: [
                 "android.hardware.audio.common@5.0",
@@ -20066,7 +20066,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.bluetooth.audio@2.2",
+    name: "vendor.mediatek.hardware.bluetooth.audio@2.2-stock",
     owner: "itel",
     strip: {
         none: true,
@@ -20074,11 +20074,11 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/vendor.mediatek.hardware.bluetooth.audio@2.2.so",
+                "proprietary/vendor/lib/vendor.mediatek.hardware.bluetooth.audio@2.2-stock.so",
             ],
             shared_libs: [
                 "android.hardware.audio.common@5.0",
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
                 "android.hidl.safe_union@1.0",
                 "libhidlbase",
                 "liblog",
@@ -20092,11 +20092,11 @@ cc_prebuilt_library_shared {
         },
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2.so",
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2-stock.so",
             ],
             shared_libs: [
                 "android.hardware.audio.common@5.0",
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
                 "android.hidl.safe_union@1.0",
                 "libhidlbase",
                 "liblog",
@@ -20808,7 +20808,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.netdagent@1.0",
+    name: "vendor.mediatek.hardware.netdagent@1.0-stock",
     owner: "itel",
     strip: {
         none: true,
@@ -20816,7 +20816,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/vendor.mediatek.hardware.netdagent@1.0.so",
+                "proprietary/vendor/lib/vendor.mediatek.hardware.netdagent@1.0-stock.so",
             ],
             shared_libs: [
                 "libhidlbase",
@@ -20831,7 +20831,7 @@ cc_prebuilt_library_shared {
         },
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so",
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.netdagent@1.0-stock.so",
             ],
             shared_libs: [
                 "libhidlbase",
@@ -27233,7 +27233,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.radio.config@1.1",
                 "android.hardware.radio.config@1.2",
                 "android.hardware.radio.config@1.3",
-                "vendor.mediatek.hardware.mtkradioex@3.0",
+                "vendor.mediatek.hardware.mtkradioex@3.0-stock",
                 "libbinder",
                 "libhidlbase",
                 "libhidltransport",
@@ -36169,7 +36169,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.lbs@1.0",
+    name: "vendor.mediatek.hardware.lbs@1.0-stock",
     owner: "itel",
     strip: {
         none: true,
@@ -36177,7 +36177,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.lbs@1.0.so",
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.lbs@1.0-stock.so",
             ],
             shared_libs: [
                 "libhidlbase",
@@ -36197,7 +36197,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.mtkradioex@2.0",
+    name: "vendor.mediatek.hardware.mtkradioex@2.0-stock",
     owner: "itel",
     strip: {
         none: true,
@@ -36205,7 +36205,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex@2.0.so",
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex@2.0-stock.so",
             ],
             shared_libs: [
                 "android.hardware.radio@1.0",
@@ -36231,7 +36231,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.mtkradioex@3.0",
+    name: "vendor.mediatek.hardware.mtkradioex@3.0-stock",
     owner: "itel",
     strip: {
         none: true,
@@ -36239,7 +36239,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex@3.0.so",
+                "proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex@3.0-stock.so",
             ],
             shared_libs: [
                 "android.hardware.radio@1.0",
@@ -36907,11 +36907,10 @@ cc_prebuilt_binary {
                 "libaudiotoolkit_vendor",
                 "libmedia_helper",
                 "libladder",
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
                 "libhfmanagerwrapper",
                 "liblog",
                 "libutils",
-                "android.system.suspend@1.0",
                 "libhidlbase",
                 "libhidltransport",
                 "libhwbinder",
@@ -36919,7 +36918,6 @@ cc_prebuilt_binary {
                 "android.hardware.light-V1-ndk",
                 "libbinder_ndk",
                 "libbinder",
-                "android.hardware.light@2.0",
                 "libc++",
                 "libc",
                 "libm",
@@ -37104,11 +37102,11 @@ cc_prebuilt_binary {
                 "android.hardware.audio.effect@7.0",
                 "android.hardware.bluetooth.audio@2.0",
                 "android.hardware.bluetooth.audio@2.1",
-                "vendor.mediatek.hardware.bluetooth.audio@2.1",
+                "vendor.mediatek.hardware.bluetooth.audio@2.1-stock",
                 "android.hardware.soundtrigger@2.3",
                 "vendor.mediatek.hardware.audio@6.1",
                 "vendor.mediatek.hardware.audio@7.1",
-                "vendor.mediatek.hardware.bluetooth.audio@2.2",
+                "vendor.mediatek.hardware.bluetooth.audio@2.2-stock",
                 "libc++",
                 "libc",
                 "libm",
@@ -37519,7 +37517,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/android.hardware.secure_element@1.2-service-mediatek",
             ],
             shared_libs: [
-                "vendor.mediatek.hardware.mtkradioex@2.0",
+                "vendor.mediatek.hardware.mtkradioex@2.0-stock",
                 "libhidlbase",
                 "libutils",
                 "android.hardware.secure_element@1.0",
@@ -37532,7 +37530,7 @@ cc_prebuilt_binary {
                 "android.hardware.radio@1.2",
                 "android.hardware.radio@1.3",
                 "android.hardware.radio@1.4",
-                "vendor.mediatek.hardware.mtkradioex@3.0",
+                "vendor.mediatek.hardware.mtkradioex@3.0-stock",
                 "libc++",
                 "libc",
                 "libm",
@@ -37909,7 +37907,7 @@ cc_prebuilt_binary {
                 "android.hardware.tetheroffload.config@1.0",
                 "android.hardware.tetheroffload.control@1.0",
                 "android.hardware.tetheroffload.control@1.1",
-                "vendor.mediatek.hardware.netdagent@1.0",
+                "vendor.mediatek.hardware.netdagent@1.0-stock",
                 "libc++",
                 "libc",
                 "libm",
@@ -38385,7 +38383,7 @@ cc_prebuilt_binary {
                 "libbinder",
                 "libhidlbase",
                 "libhidltransport",
-                "vendor.mediatek.hardware.lbs@1.0",
+                "vendor.mediatek.hardware.lbs@1.0-stock",
                 "libkmsetkey",
                 "libsysenv",
                 "vendor.mediatek.hardware.tranHwInfo@1.0",
@@ -38595,7 +38593,7 @@ cc_prebuilt_binary {
                 "libutils",
                 "libhidlbase",
                 "libifcutils_mtk",
-                "vendor.mediatek.hardware.netdagent@1.0",
+                "vendor.mediatek.hardware.netdagent@1.0-stock",
                 "libc++",
                 "libc",
                 "libm",
