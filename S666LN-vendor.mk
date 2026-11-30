@@ -1891,7 +1891,7 @@ PRODUCT_PACKAGES += \
     libcodec2_vpp_rs_plugin \
     libcodec2_vpp_rs_tran_shju_plugin \
     libcomposer_ext \
-    libformatter \
+    libformatter-hot60 \
     libgrallocusage-hot60 \
     libpq_sec \
     libpqhdrmetaparser \
