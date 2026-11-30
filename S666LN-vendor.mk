@@ -1397,6 +1397,7 @@ PRODUCT_PACKAGES += \
     libminizip \
     libmipc \
     libmnetlink_v104 \
+    libmnl-stock \
     libmtk-fusion-ril-prop-vsim \
     libmtk-ril \
     libmtk_bsg-stock \
@@ -1608,7 +1609,6 @@ PRODUCT_PACKAGES += \
     libitdfacebeauty \
     liblpcnr \
     libmagicsky_64 \
-    libmnl \
     libmorpho_HDSR \
     libmorpho_video_stabilizer \
     libmpbase \
@@ -1868,7 +1868,7 @@ PRODUCT_PACKAGES += \
     libaal_sec \
     libaegis_clientv \
     libcamalgo.hdr2sdr \
-    libcodec2 \
+    libcodec2-hot60 \
     libcodec2_aidl \
     libcodec2_fsr \
     libcodec2_hal_common \
