@@ -927,7 +927,6 @@ PRODUCT_PACKAGES += \
     libaal_key \
     libaal_mtk \
     libadpcmdec_mtk \
-    libaedv \
     libalsautils-stock \
     libapmonitor_vendor \
     libappgamepq \
@@ -973,18 +972,11 @@ PRODUCT_PACKAGES += \
     libdynamiclog \
     libeffects \
     libeffectsconfig-stock \
-    libfgauge_gm30 \
     libfile_op \
     libfp_ext_svc2 \
-    libged \
     libgpu_aux \
-    libgralloc_extra \
-    libgralloc_metadata \
-    libgralloctypes_mtk \
     libgz_gp_client \
-    libgz_uree \
     libhdrvideo \
-    libhevce_sb.ca7.android \
     libhydra \
     libhyperion_hap_ca \
     libicd_decoder \
@@ -996,8 +988,6 @@ PRODUCT_PACKAGES += \
     libispcameraca \
     libjpeg-alpha-oal_vendor \
     libjpeg-alpha_vendor \
-    libladder \
-    libmml \
     libmp3dec_mtk \
     libmsbc_mtk \
     libmtkcutils \
@@ -1020,7 +1010,6 @@ PRODUCT_PACKAGES += \
     libpower_timer \
     libpowerhal \
     libpowerhalwrap_vendor \
-    libpqframework \
     librgbwlightsensor \
     librt_extamp_intf \
     libscltm \
@@ -1196,13 +1185,11 @@ PRODUCT_PACKAGES += \
     libCamera_s5kjn1mipiraw_TimeLapse \
     libaal_cust_func \
     libaalservice \
-    libaiselector \
     libcam.hal3a.log \
     libcam.halsensor.hwintegration \
     libcamalgo.platform2 \
     libcameracustom.lens \
     libcameracustom \
-    libdpframework \
     libgpudataproducer \
     libmtk_drvb \
     libmtkcam.atmseventmgr \
@@ -1217,7 +1204,6 @@ PRODUCT_PACKAGES += \
     libnir_neon_driver \
     libpq_cust_base \
     libpq_prot \
-    libpqparamparser \
     pblcgc08a8_mipi_raw_IdxMgr \
     pblcgc08a8_mipi_raw_tuning \
     pblchi5022q_mipi_raw_IdxMgr \
@@ -1290,7 +1276,6 @@ PRODUCT_PACKAGES += \
     libh264dec_sd.ca7 \
     libh264dec_se.ca7 \
     libh264enc_sa.ca7 \
-    libmp4enc_sa.ca7 \
     libmp4enc_xa.ca7 \
     librcs_interface \
     librcs_volte_core \
@@ -1300,15 +1285,11 @@ PRODUCT_PACKAGES += \
     libvcodec_utility_plat.mt6983 \
     libvolte_core_shr \
     libvolte_xdmc_shr \
-    libvp8dec_sa.ca7 \
     libvp8enc_sa.ca7 \
     libvp9dec_sa.ca7 \
     libvpud_vcodec \
     libvcodec_utility \
-    libvcodec_utility_v3a \
     libvcodecdrv \
-    libvcodecdrv_v3a \
-    libvpudv3a_vcodec \
     vendor.mediatek.hardware.rcs@2.0 \
     APUWareApusysServer \
     APUWareHmpServer \
@@ -1330,7 +1311,6 @@ PRODUCT_PACKAGES += \
     gf_fingerprint.default \
     gps.default \
     haptic_core.default \
-    hwcomposer.mtk_common \
     android.hardware.camera.provider@2.6-impl-mediatek \
     vendor.mediatek.hardware.camera.ccap@1.0-impl \
     vendor.mediatek.hardware.camera.isphal@1.0-impl \
@@ -1344,6 +1324,7 @@ PRODUCT_PACKAGES += \
     libTranVideoFilter \
     libaibld \
     libaipe_bokeh \
+    libaisel_rs4c \
     libanc_hdr \
     libanc_hdr_adapter_hi5022q_17201859_back_g97 \
     libanc_hdr_adapter_s5kjn1_17201858_back_g97 \
@@ -1383,9 +1364,6 @@ PRODUCT_PACKAGES += \
     libcodec2_hidl@1.1-stock \
     libcodec2_hidl@1.2-stock \
     libcodec2_hidl_plugin-stock \
-    libcodec2_mtk_c2store \
-    libcodec2_mtk_vdec \
-    libcodec2_mtk_venc \
     libcodec2_soft_common-stock \
     libcodec2_soft_mtk_alacdec \
     libcodec2_soft_mtk_apedec \
@@ -1393,14 +1371,11 @@ PRODUCT_PACKAGES += \
     libcodec2_soft_mtk_mp3dec \
     libcodec2_soft_mtk_msadpcmdec \
     libcodec2_vndk-stock \
-    libcodec2_vpp_qt_plugin \
-    libcodec2_vpp_rs_plugin \
-    libcomposer_ext \
     libconnfem \
+    libdpfw_rs4cam \
     libfeaturepolicy \
     libfft_vendor \
     libforkexecwrap \
-    libformatter \
     libgf_ca \
     libgf_factory_test \
     libgf_hal \
@@ -1661,7 +1636,6 @@ PRODUCT_PACKAGES += \
     libmtkcam_featurepolicy \
     libmtkcam_featureutils \
     libmtkcam_fwkutils \
-    libmtkcam_grallocutils \
     libmtkcam_hwnode \
     libmtkcam_hwutils \
     libmtkcam_imem \
@@ -1727,7 +1701,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.postproc@1.0 \
     vendor.mediatek.hardware.camera.security@1.0 \
     vendor.mediatek.hardware.clientapi@1.0 \
-    vendor.mediatek.hardware.composer_ext@1.0 \
     vendor.mediatek.hardware.dmc@1.0 \
     vendor.mediatek.hardware.dmc@1.1 \
     vendor.mediatek.hardware.dmc@1.2 \
@@ -1773,9 +1746,7 @@ PRODUCT_PACKAGES += \
     android.hardware.drm@1.4-service.widevine \
     android.hardware.gatekeeper@1.0-service \
     android.hardware.gnss-service.mediatek \
-    android.hardware.graphics.composer@2.3-service \
     android.hardware.lights-service.mediatek \
-    android.hardware.media.c2@1.2-mediatek-64b \
     android.hardware.memtrack-service.mediatek \
     android.hardware.neuralnetworks-shim-service-mtk \
     android.hardware.nfc@1.2-service \
@@ -1787,7 +1758,6 @@ PRODUCT_PACKAGES += \
     android.hardware.vibrator-service.mediatek-stock \
     android.hardware.wifi@1.0-service-stock \
     hostapd \
-    android.hardware.graphics.allocator@4.0-service-mediatek.mt6789 \
     camerahalserver \
     mtkfusionrild \
     tetheroffloadservice \
@@ -1795,7 +1765,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mms@1.6-service \
     vendor.mediatek.hardware.mtkpower@1.0-service \
     vendor.mediatek.hardware.nvram@1.1-service \
-    vendor.mediatek.hardware.pq@2.2-service \
     vendor.mediatek.hardware.tranHwInfo@1.0-service \
     vendor.tne@1.0-service \
     vendor.transsion.hardware.trancam.trancamserver@1.0-service \
@@ -1809,7 +1778,6 @@ PRODUCT_PACKAGES += \
     mnld \
     mt6660_calibration \
     jpegtool \
-    v3avpud.mt6789 \
     mtk_agpsd \
     mtk_pkm_service \
     muxreport \
@@ -1839,6 +1807,115 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     libGLES_mali \
+    libmtk_mali_user
+
+PRODUCT_COPY_FILES += \
+    vendor/itel/S666LN/proprietary/vendor/etc/gralloc/dpu_aeu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/dpu_aeu.xml \
+    vendor/itel/S666LN/proprietary/vendor/etc/gralloc/vpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/vpu.xml \
+    vendor/itel/S666LN/proprietary/vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy \
+    vendor/itel/S666LN/proprietary/vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy
+
+PRODUCT_PACKAGES += \
+    android.hardware.common-V2-ndk \
+    android.hardware.graphics.allocator-V2-ndk \
+    android.hardware.graphics.common-V6-ndk \
+    android.hardware.graphics.common@1.0 \
+    android.hardware.graphics.common@1.1 \
+    android.hardware.graphics.common@1.2 \
+    android.hardware.graphics.mapper@2.0 \
+    android.hardware.graphics.mapper@2.1 \
+    android.hardware.graphics.mapper@3.0 \
+    android.hardware.graphics.mapper@4.0 \
+    arm.graphics-V5-ndk \
+    mapper.mediatek \
+    libaedv \
+    libfgauge_gm30 \
+    libged \
     libgpud \
-    libmtk_mali_user \
-    vendor.mediatek.hardware.graphics-V1-ndk
+    libgralloc_extra \
+    libgralloc_metadata \
+    libgralloctypes \
+    libgralloctypes_mtk \
+    libgz_uree \
+    libhevce_sb.ca7.android \
+    libladder \
+    libmml \
+    libmp4enc_sa.ca7 \
+    libpqframework \
+    libvp8dec_sa.ca7 \
+    libaiselector \
+    libdpframework \
+    libpqparamparser \
+    libvcodec_utility_v3a \
+    libvcodecdrv_v3a \
+    libvpudv3a_vcodec \
+    vendor.mediatek.hardware.graphics-V1-ndk \
+    android.frameworks.sensorservice-V1-ndk \
+    android.hardware.common.fmq-V1-ndk \
+    android.hardware.drm.common-V1-ndk \
+    android.hardware.graphics.allocator@2.0 \
+    android.hardware.graphics.allocator@3.0 \
+    android.hardware.graphics.allocator@4.0 \
+    android.hardware.graphics.composer3-V4-ndk \
+    android.hardware.sensors-V2-ndk \
+    android.hardware.sensors-V3-ndk \
+    android.hidl.memory.token@1.0 \
+    android.hidl.memory@1.0 \
+    android.system.suspend-V1-ndk \
+    hwcomposer.mtk_common \
+    android.hardware.graphics.allocator-V2-mediatek \
+    vendor.mediatek.hardware.pq_aidl-impl \
+    libaal_sec \
+    libaegis_clientv \
+    libcamalgo.hdr2sdr \
+    libcodec2 \
+    libcodec2_aidl \
+    libcodec2_fsr \
+    libcodec2_hal_common \
+    libcodec2_hidl@1.0 \
+    libcodec2_hidl@1.1 \
+    libcodec2_hidl@1.2 \
+    libcodec2_hidl_plugin \
+    libcodec2_mtk_c2store \
+    libcodec2_mtk_vdec \
+    libcodec2_mtk_venc \
+    libcodec2_soft_common \
+    libcodec2_vndk \
+    libcodec2_vpp_AIMEMC_plugin \
+    libcodec2_vpp_AISR_plugin \
+    libcodec2_vpp_fa_plugin \
+    libcodec2_vpp_ft_plugin \
+    libcodec2_vpp_mi_plugin \
+    libcodec2_vpp_qt_plugin \
+    libcodec2_vpp_roi_plugin \
+    libcodec2_vpp_rs_plugin \
+    libcodec2_vpp_rs_tran_shju_plugin \
+    libcomposer_ext \
+    libformatter \
+    libgrallocusage \
+    libpq_sec \
+    libpqhdrmetaparser \
+    libpqsharememory \
+    libpqtuning \
+    libpqxmlflagparser \
+    libpqxmlparser \
+    libsdrparser \
+    libsilkybrightnesscore \
+    libsr_lut \
+    libtinyxml2 \
+    libmtkcam_grallocutils \
+    vendor.mediatek.hardware.composer_ext-V1-ndk \
+    vendor.mediatek.hardware.composer_ext@1.0 \
+    vendor.mediatek.hardware.mmagent-V1-ndk \
+    vendor.mediatek.hardware.mmlpq-V3-ndk \
+    vendor.mediatek.hardware.pq_aidl-V8-ndk \
+    vendor.transsion.hardware.aegis-V1-ndk \
+    manifest_allocator.xml \
+    manifest_hwcomposer.xml \
+    manifest_media_c2_default.xml \
+    mapper.mediatek.xml \
+    android.hardware.graphics.composer@2.3-service \
+    android.hardware.media.c2@1.2-mediatek-64b \
+    android.hardware.graphics.allocator@4.0-service-mediatek.mt6789 \
+    vendor.mediatek.hardware.pq@2.2-service \
+    v3avpud.mt6789
