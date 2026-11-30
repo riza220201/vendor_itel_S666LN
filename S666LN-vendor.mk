@@ -1816,16 +1816,16 @@ PRODUCT_COPY_FILES += \
     vendor/itel/S666LN/proprietary/vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy
 
 PRODUCT_PACKAGES += \
-    android.hardware.common-V2-ndk \
-    android.hardware.graphics.allocator-V2-ndk \
-    android.hardware.graphics.common-V6-ndk \
-    android.hardware.graphics.common@1.0 \
-    android.hardware.graphics.common@1.1 \
-    android.hardware.graphics.common@1.2 \
-    android.hardware.graphics.mapper@2.0 \
-    android.hardware.graphics.mapper@2.1 \
-    android.hardware.graphics.mapper@3.0 \
-    android.hardware.graphics.mapper@4.0 \
+    android.hardware.common-V2-ndk-hot60 \
+    android.hardware.graphics.allocator-V2-ndk-hot60 \
+    android.hardware.graphics.common-V6-ndk-hot60 \
+    android.hardware.graphics.common@1.0-hot60 \
+    android.hardware.graphics.common@1.1-hot60 \
+    android.hardware.graphics.common@1.2-hot60 \
+    android.hardware.graphics.mapper@2.0-hot60 \
+    android.hardware.graphics.mapper@2.1-hot60 \
+    android.hardware.graphics.mapper@3.0-hot60 \
+    android.hardware.graphics.mapper@4.0-hot60 \
     arm.graphics-V5-ndk \
     mapper.mediatek \
     libaedv \
@@ -1834,7 +1834,7 @@ PRODUCT_PACKAGES += \
     libgpud \
     libgralloc_extra \
     libgralloc_metadata \
-    libgralloctypes \
+    libgralloctypes-hot60 \
     libgralloctypes_mtk \
     libgz_uree \
     libhevce_sb.ca7.android \
@@ -1850,18 +1850,18 @@ PRODUCT_PACKAGES += \
     libvcodecdrv_v3a \
     libvpudv3a_vcodec \
     vendor.mediatek.hardware.graphics-V1-ndk \
-    android.frameworks.sensorservice-V1-ndk \
-    android.hardware.common.fmq-V1-ndk \
-    android.hardware.drm.common-V1-ndk \
-    android.hardware.graphics.allocator@2.0 \
-    android.hardware.graphics.allocator@3.0 \
-    android.hardware.graphics.allocator@4.0 \
-    android.hardware.graphics.composer3-V4-ndk \
-    android.hardware.sensors-V2-ndk \
-    android.hardware.sensors-V3-ndk \
-    android.hidl.memory.token@1.0 \
-    android.hidl.memory@1.0 \
-    android.system.suspend-V1-ndk \
+    android.frameworks.sensorservice-V1-ndk-hot60 \
+    android.hardware.common.fmq-V1-ndk-hot60 \
+    android.hardware.drm.common-V1-ndk-hot60 \
+    android.hardware.graphics.allocator@2.0-hot60 \
+    android.hardware.graphics.allocator@3.0-hot60 \
+    android.hardware.graphics.allocator@4.0-hot60 \
+    android.hardware.graphics.composer3-V4-ndk-hot60 \
+    android.hardware.sensors-V2-ndk-hot60 \
+    android.hardware.sensors-V3-ndk-hot60 \
+    android.hidl.memory.token@1.0-hot60 \
+    android.hidl.memory@1.0-hot60 \
+    android.system.suspend-V1-ndk-hot60 \
     hwcomposer.mtk_common \
     android.hardware.graphics.allocator-V2-mediatek \
     vendor.mediatek.hardware.pq_aidl-impl \
@@ -1869,18 +1869,18 @@ PRODUCT_PACKAGES += \
     libaegis_clientv \
     libcamalgo.hdr2sdr \
     libcodec2-hot60 \
-    libcodec2_aidl \
+    libcodec2_aidl-hot60 \
     libcodec2_fsr \
-    libcodec2_hal_common \
-    libcodec2_hidl@1.0 \
-    libcodec2_hidl@1.1 \
-    libcodec2_hidl@1.2 \
+    libcodec2_hal_common-hot60 \
+    libcodec2_hidl@1.0-hot60 \
+    libcodec2_hidl@1.1-hot60 \
+    libcodec2_hidl@1.2-hot60 \
     libcodec2_hidl_plugin \
     libcodec2_mtk_c2store \
     libcodec2_mtk_vdec \
     libcodec2_mtk_venc \
-    libcodec2_soft_common \
-    libcodec2_vndk \
+    libcodec2_soft_common-hot60 \
+    libcodec2_vndk-hot60 \
     libcodec2_vpp_AIMEMC_plugin \
     libcodec2_vpp_AISR_plugin \
     libcodec2_vpp_fa_plugin \
@@ -1892,7 +1892,7 @@ PRODUCT_PACKAGES += \
     libcodec2_vpp_rs_tran_shju_plugin \
     libcomposer_ext \
     libformatter \
-    libgrallocusage \
+    libgrallocusage-hot60 \
     libpq_sec \
     libpqhdrmetaparser \
     libpqsharememory \
@@ -1902,7 +1902,7 @@ PRODUCT_PACKAGES += \
     libsdrparser \
     libsilkybrightnesscore \
     libsr_lut \
-    libtinyxml2 \
+    libtinyxml2-hot60 \
     libmtkcam_grallocutils \
     vendor.mediatek.hardware.composer_ext-V1-ndk \
     vendor.mediatek.hardware.composer_ext@1.0 \
