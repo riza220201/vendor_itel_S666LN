@@ -1724,6 +1724,7 @@ PRODUCT_PACKAGES += \
     vendor.trustonic.tee.tui@1.0 \
     vendor.trustonic.tee@1.0 \
     vendor.trustonic.tee@1.1 \
+    libshowlogo \
     audiocmdservice_atci \
     autobt \
     bt_dump \
@@ -1803,7 +1804,8 @@ PRODUCT_PACKAGES += \
     wfca \
     wlan_assistant \
     wmt_launcher \
-    wmt_loader
+    wmt_loader \
+    kpoc_charger
 
 PRODUCT_PACKAGES += \
     libGLES_mali \
