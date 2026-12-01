@@ -36922,6 +36922,7 @@ cc_prebuilt_binary {
         },
     },
     compile_multilib: "64",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -41703,6 +41704,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_hidl@1.0-hot60.so",
             ],
             shared_libs: [
+                "libshim_bqhelper",
                 "android.hardware.graphics.bufferqueue@1.0",
                 "android.hardware.graphics.bufferqueue@2.0",
                 "android.hardware.graphics.common@1.0-hot60",
@@ -41746,6 +41748,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_hidl@1.1-hot60.so",
             ],
             shared_libs: [
+                "libshim_bqhelper",
                 "android.hardware.graphics.bufferqueue@1.0",
                 "android.hardware.graphics.bufferqueue@2.0",
                 "android.hardware.graphics.common@1.0-hot60",
@@ -41791,6 +41794,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_hidl@1.2-hot60.so",
             ],
             shared_libs: [
+                "libshim_bqhelper",
                 "android.hardware.graphics.bufferqueue@1.0",
                 "android.hardware.graphics.bufferqueue@2.0",
                 "android.hardware.graphics.common@1.0-hot60",
