@@ -1875,7 +1875,7 @@ PRODUCT_PACKAGES += \
     libcodec2_hidl@1.0-hot60 \
     libcodec2_hidl@1.1-hot60 \
     libcodec2_hidl@1.2-hot60 \
-    libcodec2_hidl_plugin \
+    libcodec2_hidl_plugin-hot60 \
     libcodec2_mtk_c2store \
     libcodec2_mtk_vdec \
     libcodec2_mtk_venc \

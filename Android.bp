@@ -41602,7 +41602,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libui",
                 "libutils",
-                "libcodec2_hidl_plugin",
+                "libcodec2_hidl_plugin-hot60",
                 "libc++",
                 "libc",
                 "libm",
@@ -41721,7 +41721,7 @@ cc_prebuilt_library_shared {
                 "libui",
                 "libutils",
                 "libstagefright_bufferqueue_helper",
-                "libcodec2_hidl_plugin",
+                "libcodec2_hidl_plugin-hot60",
                 "libc++",
                 "libc",
                 "libm",
@@ -41766,7 +41766,7 @@ cc_prebuilt_library_shared {
                 "libui",
                 "libutils",
                 "libstagefright_bufferqueue_helper",
-                "libcodec2_hidl_plugin",
+                "libcodec2_hidl_plugin-hot60",
                 "libc++",
                 "libc",
                 "libm",
@@ -41813,7 +41813,7 @@ cc_prebuilt_library_shared {
                 "libui",
                 "libutils",
                 "libstagefright_bufferqueue_helper",
-                "libcodec2_hidl_plugin",
+                "libcodec2_hidl_plugin-hot60",
                 "libc++",
                 "libc",
                 "libm",
@@ -41827,7 +41827,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcodec2_hidl_plugin",
+    name: "libcodec2_hidl_plugin-hot60",
     owner: "itel",
     strip: {
         none: true,
@@ -41835,7 +41835,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libcodec2_hidl_plugin.so",
+                "proprietary/vendor/lib64/libcodec2_hidl_plugin-hot60.so",
             ],
             shared_libs: [
                 "libbase",
