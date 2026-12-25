@@ -1020,7 +1020,6 @@ PRODUCT_PACKAGES += \
     libstrongswan \
     libthha \
     libtinycompress \
-    libudf \
     libvcodec_oal \
     libvcodecdrv_header_stub \
     libverno \
